@@ -1,0 +1,6 @@
+@EF_CORE_T2_AutoMapper_HostAddress = http://localhost:5208
+
+GET {{EF_CORE_T2_AutoMapper_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
